@@ -1,0 +1,10 @@
+import React, { useState, useEffect } from 'react';
+import { motion, AnimatePresence, useScroll, useTransform } from 'framer-motion';
+import { ShoppingCart, Menu, X, ArrowRight, Zap, CheckCircle2, Facebook, Instagram, Twitter } from 'lucide-react';
+
+const Navbar = () => {
+    </main>
+  );
+}
+
+export default App;

@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --color-rush-lime: #ccff00;
+  --color-rush-citrus: #ff9900;
+  --color-rush-berry: #8a2be2;
+  --color-rush-peach: #ff6b6b;
+  --color-rush-pineapple: #ffd700;
+
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Outfit", "Inter", sans-serif;
+}
+
+:root {
+  background-color: #050505;
+  color: white;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply antialiased overflow-x-hidden;
+}
+
+.text-stroke {
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.3);
+  color: transparent;
+}
+
+.glass-nav {
+  @apply bg-black/50 backdrop-blur-md border-b border-white/10;
+}
+
+/* Marquee animation */
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 24s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
