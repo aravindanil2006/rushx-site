@@ -15,6 +15,9 @@ import {
   ChevronDown,
 } from 'lucide-react';
 
+// Helper to get the correct asset path with Vite's base URL for GitHub Pages
+const assetPath = (path) => `${import.meta.env.BASE_URL}${path.replace(/^\//, '')}`;
+
 /* ------------------------------------------------------------------ */
 /*  Shared animation helpers                                           */
 /* ------------------------------------------------------------------ */
@@ -147,7 +150,7 @@ const Hero = () => {
         initial={{ scale: 1.2, opacity: 0 }}
         animate={{ scale: 1, opacity: 0.35 }}
         transition={{ duration: 1.5 }}
-        src="/assets/images/image12.png"
+        src={assetPath('/assets/images/image12.png')}
         className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[130%] max-w-none opacity-35 pointer-events-none mix-blend-screen"
         alt=""
         aria-hidden="true"
@@ -213,7 +216,7 @@ const Hero = () => {
             className="relative z-20"
           >
             <img
-              src="/assets/images/image16.png"
+              src={assetPath('/assets/images/image16.png')}
               alt="RushX Citrus Charge energy drink can"
               className="h-[340px] sm:h-[460px] md:h-[600px] xl:h-[660px] object-contain drop-shadow-[0_0_60px_rgba(204,255,0,0.3)]"
             />
@@ -224,7 +227,7 @@ const Hero = () => {
             style={{ y: y3 }}
             animate={{ y: [0, -20, 0], rotate: [0, 10, 0] }}
             transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut' }}
-            src="/assets/images/image15.png"
+            src={assetPath('/assets/images/image15.png')}
             className="absolute top-0 right-0 w-24 sm:w-40 md:w-56 z-30 drop-shadow-2xl"
             alt="Orange"
           />
@@ -232,7 +235,7 @@ const Hero = () => {
             style={{ y: y4 }}
             animate={{ y: [0, 24, 0], rotate: [0, -15, 0] }}
             transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut' }}
-            src="/assets/images/image14.png"
+            src={assetPath('/assets/images/image14.png')}
             className="absolute bottom-4 left-0 w-24 sm:w-36 md:w-48 z-10 opacity-80"
             alt="Blueberries"
           />
@@ -282,7 +285,7 @@ const Intro = () => (
       >
         <div className="relative rounded-[3rem] overflow-hidden bg-gradient-to-br from-rush-lime via-[#9fdc00] to-[#3a7d00] aspect-square">
           <img
-            src="/assets/images/image18.png"
+            src={assetPath('/assets/images/image18.png')}
             alt="RushX Lightning Lime can"
             className="absolute inset-0 w-full h-full object-contain p-10 rotate-6 hover:rotate-0 hover:scale-105 transition-transform duration-700"
           />
@@ -290,7 +293,7 @@ const Intro = () => (
         <motion.img
           animate={{ y: [0, -14, 0] }}
           transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut' }}
-          src="/assets/images/image21.png"
+          src={assetPath('/assets/images/image21.png')}
           alt=""
           aria-hidden="true"
           className="absolute -bottom-8 -right-6 w-32 md:w-44 opacity-90 pointer-events-none"
@@ -348,8 +351,8 @@ const FLAVORS = [
     color: 'from-[#d4ff33] via-[#b6e800] to-[#7cae00]',
     accent: 'text-black',
     textColor: 'text-black',
-    img: '/assets/images/image18.png',
-    fruit: '/assets/images/image21.png',
+    img: assetPath('/assets/images/image18.png'),
+    fruit: assetPath('/assets/images/image21.png'),
     tag: 'Zesty & Sharp',
     desc: 'Electric citrus bite with a crisp, clean finish.',
   },
@@ -358,8 +361,8 @@ const FLAVORS = [
     color: 'from-[#8a2be2] via-[#5c1a9e] to-[#2a0b4d]',
     accent: 'text-white',
     textColor: 'text-white',
-    img: '/assets/images/image19.png',
-    fruit: '/assets/images/image44.png',
+    img: assetPath('/assets/images/image19.png'),
+    fruit: assetPath('/assets/images/image44.png'),
     tag: 'Wild & Sweet',
     desc: 'Deep berry sweetness layered with a cool, smooth edge.',
   },
@@ -368,8 +371,8 @@ const FLAVORS = [
     color: 'from-[#ffe14d] via-[#ffd700] to-[#c9a800]',
     accent: 'text-black',
     textColor: 'text-black',
-    img: '/assets/images/image20.png',
-    fruit: '/assets/images/image31.png',
+    img: assetPath('/assets/images/image20.png'),
+    fruit: assetPath('/assets/images/image31.png'),
     tag: 'Island Vibe',
     desc: 'Tropical pineapple with a crisp, uplifting snap.',
   },
@@ -555,17 +558,17 @@ const INGREDIENTS = [
   {
     title: 'Natural Caffeine',
     desc: 'A steady, smooth lift to help you stay sharp.',
-    img: '/assets/images/image22.png',
+    img: assetPath('/assets/images/image22.png'),
   },
   {
     title: 'Real Fruit Flavors',
     desc: 'Lime, berry, and pineapple — each one distinct.',
-    img: '/assets/images/image15.png',
+    img: assetPath('/assets/images/image15.png'),
   },
   {
     title: 'Hydration Support',
     desc: 'A refreshing balance that keeps you feeling at your best.',
-    img: '/assets/images/image6.png',
+    img: assetPath('/assets/images/image6.png'),
   },
 ];
 
